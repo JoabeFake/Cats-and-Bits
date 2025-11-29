@@ -1,11 +1,13 @@
 event_inherited()
 
-connector_in1 = instance_create_layer(x - 16, y - 16, "Gates", obj_connector);
-connector_in2 = instance_create_layer(x - 16, y + 16, "Gates", obj_connector);
-connector_out = instance_create_layer(x + 16, y, "Gates", obj_connector);
+connector_in1 = instance_create_layer(x - 16, y - 16, "Gates", obj_connector_old);
+connector_in2 = instance_create_layer(x - 16, y + 16, "Gates", obj_connector_old);
+connector_out = instance_create_layer(x + 16, y, "Gates", obj_connector_old);
 
 connector_out.is_input = false;
 connector_out.owner = id;
+
+uls_collider_define_shape_custom(-9, -6, -14, -6, -14, -14, 2, -14, 9, -7, 14, -6, 14, 6, 9, 6, 2, 14, -14, 14, -14, 6, -9, 6);
 
 attached = [];
 

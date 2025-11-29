@@ -33,8 +33,8 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v1","%Name":"fase","filters":[],"listItems":[],"multiselect":false,"name":"fase","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":1,},
-    {"$GMObjectProperty":"v1","%Name":"destino","filters":[
+    {"$GMObjectProperty":"v2","%Name":"fase","filters":[],"listItems":[],"multiselect":false,"name":"fase","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":1,},
+    {"$GMObjectProperty":"v2","%Name":"destino","filters":[
         "GMRoom",
       ],"listItems":[],"multiselect":false,"name":"destino","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"Fase_1","path":"rooms/Fase_1/Fase_1.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"Fase_1","varType":5,},
   ],

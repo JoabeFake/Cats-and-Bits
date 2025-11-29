@@ -27,7 +27,7 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v1","%Name":"z_height","filters":[
+    {"$GMObjectProperty":"v2","%Name":"z_height","filters":[
         "GMTileSet",
         "GMSprite",
         "GMSound",

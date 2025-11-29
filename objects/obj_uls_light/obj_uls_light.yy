@@ -29,7 +29,7 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v1","%Name":"light_initial_radius","filters":[
+    {"$GMObjectProperty":"v2","%Name":"light_initial_radius","filters":[
         "GMTileSet",
         "GMSprite",
         "GMSound",
@@ -41,7 +41,7 @@
         "GMObject",
         "GMRoom",
       ],"listItems":null,"multiselect":false,"name":"light_initial_radius","rangeEnabled":true,"rangeMax":512.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"320","varType":0,},
-    {"$GMObjectProperty":"v1","%Name":"light_animation","filters":[
+    {"$GMObjectProperty":"v2","%Name":"light_animation","filters":[
         "GMTileSet",
         "GMSprite",
         "GMSound",

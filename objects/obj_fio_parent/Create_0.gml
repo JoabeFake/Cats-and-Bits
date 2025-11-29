@@ -1,5 +1,5 @@
-connector_in = instance_create_layer(x - sprite_width / 2, y, "Gates", obj_connector);
-connector_out = instance_create_layer(x + sprite_width / 2, y, "Gates", obj_connector);
+connector_in = instance_create_layer(x - sprite_width / 2, y, "Gates", obj_connector_old);
+connector_out = instance_create_layer(x + sprite_width / 2, y, "Gates", obj_connector_old);
 signal = false;
 
 connector_in.is_input = true;

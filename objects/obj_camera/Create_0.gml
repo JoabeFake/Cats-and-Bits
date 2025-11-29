@@ -1,5 +1,10 @@
 //Alvo
-global.cam_alvo = obj_player;
+
+if(instance_exists(obj_player)){
+	global.cam_alvo = obj_player;
+}else{
+	global.cam_alvo = obj_player_old;
+}
 
 //Tamanho da Camera
 global.cam_w = camera_get_view_width(view_camera[0]);

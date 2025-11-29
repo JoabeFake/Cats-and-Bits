@@ -1,9 +1,9 @@
 event_inherited(); // Mantém o comportamento herdado, se houver
 
 // Criação dos conectores (2 de entrada, 1 de saída)
-connector_in1 = instance_create_layer(x - 16, y - 16, "Gates", obj_connector);
-connector_in2 = instance_create_layer(x - 16, y + 16, "Gates", obj_connector);
-connector_out = instance_create_layer(x + 16, y, "Gates", obj_connector);
+connector_in1 = instance_create_layer(x - 16, y - 16, "Gates", obj_connector_old);
+connector_in2 = instance_create_layer(x - 16, y + 16, "Gates", obj_connector_old);
+connector_out = instance_create_layer(x + 16, y, "Gates", obj_connector_old);
 
 // Inicializa os sinais como falsos para evitar que comecem acesos
 connector_in1.signal = false;

@@ -27,10 +27,10 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v1","%Name":"musica","filters":[
+    {"$GMObjectProperty":"v2","%Name":"musica","filters":[
         "GMSound",
       ],"listItems":[],"multiselect":false,"name":"musica","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"Melancholic_Walk","path":"sounds/Melancholic_Walk/Melancholic_Walk.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"Melancholic_Walk","varType":5,},
-    {"$GMObjectProperty":"v1","%Name":"musica2","filters":[
+    {"$GMObjectProperty":"v2","%Name":"musica2","filters":[
         "GMSound",
       ],"listItems":[],"multiselect":false,"name":"musica2","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":5,},
   ],

@@ -2,7 +2,7 @@ if (mouse_check_button_pressed(mb_left)) {
     var mx = device_mouse_x(0);
     var my = device_mouse_y(0);
     
-    var clicked = instance_position(mx, my, obj_connector);
+    var clicked = instance_position(mx, my, obj_connector_old);
     
     if (clicked != noone) {
         // Se ainda não temos um conector selecionado

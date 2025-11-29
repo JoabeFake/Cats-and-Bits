@@ -33,11 +33,11 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v1","%Name":"collision_type","filters":[],"listItems":[
+    {"$GMObjectProperty":"v2","%Name":"collision_type","filters":[],"listItems":[
         "\"rectangle\"",
         "\"circle\"",
       ],"multiselect":false,"name":"collision_type","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"rectangle\"","varType":6,},
-    {"$GMObjectProperty":"v1","%Name":"collision_buffer","filters":[],"listItems":[],"multiselect":false,"name":"collision_buffer","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"1","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"collision_buffer","filters":[],"listItems":[],"multiselect":false,"name":"collision_buffer","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"1","varType":0,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

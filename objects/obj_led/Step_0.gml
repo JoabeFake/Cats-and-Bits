@@ -2,7 +2,7 @@ signal = connector_in.signal;
 
 if(signal){
 	if(has_light){
-		uls_set_light_alpha(light, 0.7);
+		uls_set_light_alpha(light, 0.3);
 	}
 	image_index = 0;
 }else{
