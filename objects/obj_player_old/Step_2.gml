@@ -7,7 +7,7 @@ array_foreach(attached, function(_item){
 	_item.inst.image_angle = image_angle;
 })
 
-scr_collision(obj_wall);
+//scr_collision(obj_wall);
 
 var inst = instance_place(x, y, obj_pushpull);
 
@@ -25,7 +25,7 @@ if (inst != noone) {
     move_outside_all(pdir, spd);
 }
 
-scr_collision(obj_pushpull);
+//scr_collision(obj_pushpull);
 
 x += x_speed;
 y += y_speed;

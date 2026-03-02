@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Bloco_de_Notas",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Bloco_de_Notas",
+  "parent":{
+    "name":"Objetos",
+    "path":"folders/Objetos.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,6 +1,6 @@
-scr_collision(obj_wall);
-scr_collision(obj_pushpull);
-scr_collision(obj_player_old);
+//scr_collision(obj_wall);
+//scr_collision(obj_pushpull);
+//scr_collision(obj_player_old);
 
 var inst = instance_place(x, y, obj_pushpull);
 

@@ -16,9 +16,6 @@
     {"name":"inst_7710F2E","path":"rooms/Debug_Room_Rework/Debug_Room_Rework.yy",},
     {"name":"inst_2DB0465B","path":"rooms/Debug_Room_Rework/Debug_Room_Rework.yy",},
     {"name":"inst_3DFD234E","path":"rooms/Debug_Room_Rework/Debug_Room_Rework.yy",},
-    {"name":"inst_1144BF01","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_4ABB4BC","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_76F96901","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[
